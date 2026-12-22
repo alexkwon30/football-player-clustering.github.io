@@ -58,10 +58,7 @@
 ### ③ 이적 추천 시스템
 * 타겟 팀의 클러스터 분포를 바탕으로 **주력 유형 강화** 및 **부족 유형 보완** 전략 수립
 * 복합 추천 점수 산출:
-  $$\text{Total Score} = 0.35 \times \text{Team Similarity} + 0.30 \times \text{Overall}_{\text{norm}} + 0.20 \times \text{Value Score}_{\text{norm}} + 0.15 \times \text{Age Score}$$
-* **현실 정합성 확인:** Arsenal(플레이메이커·박스투박스·섀도우 스트라이커 부족) 및 Villarreal의 취약 유형 진단 결과가 이후 실제 이적시장 영입(데클란 라이스, 카이 하베르츠, 위리엔 팀버르 등)과 높은 일치도를 보임
-
-<!-- ![이적 추천 결과](assets/transfer_recommendation_grid.png) -->
+* **현실 정합성 확인:** Arsenal(플레이메이커·박스투박스·섀도우 스트라이커 부족) 및 Villarreal의 취약 유형 진단 결과가 이후 실제 이적시장 영입(라이스, 하베르츠, 팀버 등)과 높은 일치도를 보임
 
 ---
 
@@ -70,6 +67,3 @@
 * **향후 방향:** 다중 시즌 데이터 확장, 경기 이벤트 데이터 결합, GNN(Graph Neural Network)을 활용한 선수 간 시너지 모델링
 
 ---
-
-## 📂 5. 산출물
-* [📄 최종 발표 자료 (PDF)](docs/Project_1_축구팀.pdf)
